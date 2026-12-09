@@ -1,26 +1,56 @@
-# AccuKnox Python Assignment
+# Python Assignment
 
-This folder contains the three Python assignment programs.
+This repository contains the Python programs I completed as part of my assignment.
 
-## Problem 1 - Books API
+## Projects
 
-Gets book details from Open Library and saves the title, author and publication year in an SQLite database.
+### 1. Books API and SQLite
+- Fetches book details using the Open Library API.
+- Stores book information in an SQLite database.
+- Retrieves and displays the saved books.
 
-Run: `python problem_1_books_api/books_api.py`
+### 2. Student Scores
+- Gets student details through a local API.
+- Calculates the average score.
+- Displays student scores using a bar chart.
 
-## Problem 2 - Student Scores
+### 3. CSV to SQLite
+- Reads student details from a CSV file.
+- Stores the data in an SQLite database.
+- Retrieves the stored records.
 
-Gets student scores from a local API, calculates the average and creates a bar chart.
+## Technologies Used
+- Python
+- SQLite
+- REST API
+- JSON
+- CSV
+- Matplotlib / SVG chart generation
 
-Open two terminals in `problem_2_student_scores`:
+## How to Run
 
-1. Run `python api_server.py` in the first terminal.
-2. Run `python student_scores.py` in the second terminal.
+Install the required packages:
 
-## Problem 3 - CSV to SQLite
+```bash
+pip install -r requirements.txt
+```
 
-Reads names and email addresses from a CSV file, stores them in SQLite and displays the records.
+Run each project from its respective folder:
 
-Run from the `problem_3_csv_to_sqlite` folder: `python import_users.py`
+```bash
+python books_api.py
+```
 
-All programs use Python's built-in modules. No `pip install` is required.
+```bash
+python api_server.py
+```
+
+In another terminal:
+
+```bash
+python student_scores.py
+```
+
+```bash
+python import_users.py
+```
